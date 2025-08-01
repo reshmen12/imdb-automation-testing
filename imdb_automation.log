@@ -1,0 +1,612 @@
+2025-07-03 19:09:30,237 - INFO - Starting IMDB automation test...
+2025-07-03 19:09:30,237 - INFO - ====== WebDriver manager ======
+2025-07-03 19:09:31,061 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-03 19:09:31,139 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-03 19:09:31,205 - INFO - Driver [C:\Users\RESHMEN.K\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-03 19:09:32,398 - INFO - Chrome driver setup successfully
+2025-07-03 19:09:32,398 - INFO - Generated user data: {'first_name': 'TestFrmxhhmw', 'email': 'testfrmxhhmw@example.com', 'password': 'Test@frmxhhmw123'}
+2025-07-03 19:09:32,398 - INFO - Navigating to IMDB homepage...
+2025-07-03 19:09:37,576 - INFO - Successfully loaded IMDB homepage
+2025-07-03 19:09:41,592 - INFO - Looking for sign in button...
+2025-07-03 19:09:43,651 - INFO - Successfully clicked sign in button
+2025-07-03 19:09:49,664 - INFO - Starting account creation process...
+2025-07-03 19:10:30,289 - INFO - Filling registration form...
+2025-07-03 19:11:10,838 - WARNING - Could not find Name field
+2025-07-03 19:11:42,326 - WARNING - Could not find Email field
+2025-07-03 19:12:13,723 - WARNING - Could not find Password field
+2025-07-03 19:12:46,305 - INFO - Successfully filled registration form
+2025-07-03 19:13:01,643 - INFO - Clicked submit button for registration
+2025-07-03 19:13:06,693 - INFO - IMDB automation completed successfully!
+2025-07-03 19:13:15,894 - INFO - Browser closed
+2025-07-03 19:16:08,866 - INFO - Starting IMDB automation test...
+2025-07-03 19:16:08,867 - INFO - ====== WebDriver manager ======
+2025-07-03 19:16:09,659 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-03 19:16:09,695 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-03 19:16:09,729 - INFO - Driver [C:\Users\RESHMEN.K\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-03 19:16:10,854 - INFO - Chrome driver setup successfully
+2025-07-03 19:16:10,855 - INFO - Generated user data: {'first_name': 'TestQlzduyso', 'email': 'testqlzduyso@example.com', 'password': 'Test@qlzduyso123'}
+2025-07-03 19:16:10,855 - INFO - Navigating to IMDB homepage...
+2025-07-03 19:16:14,709 - INFO - Successfully loaded IMDB homepage
+2025-07-03 19:16:16,867 - INFO - ============================================================
+2025-07-03 19:16:16,868 - INFO - PAGE DEBUG INFORMATION
+2025-07-03 19:16:16,868 - INFO - ============================================================
+2025-07-03 19:16:16,868 - INFO - Current URL: https://www.imdb.com/
+2025-07-03 19:16:16,868 - INFO - Page Title: IMDb: Ratings, Reviews, and Where to Watch the Best Movies & TV Shows
+2025-07-03 19:16:16,882 - INFO - Found 135 links on the page
+2025-07-03 19:16:17,088 - INFO - Sign-in related links found:
+2025-07-03 19:16:17,098 - INFO - Found 2 forms on the page
+2025-07-03 19:16:17,105 - INFO - Found 13 input fields on the page
+2025-07-03 19:16:17,130 - INFO -   Input 1: type='checkbox', name='imdbHeader-navDrawer', id='imdbHeader-navDrawer', placeholder='', visible=False
+2025-07-03 19:16:17,155 - INFO -   Input 2: type='radio', name='nav-categories-list', id='nav-link-categories-mov', placeholder='', visible=False
+2025-07-03 19:16:17,178 - INFO -   Input 3: type='radio', name='nav-categories-list', id='nav-link-categories-tvshows', placeholder='', visible=False
+2025-07-03 19:16:17,194 - INFO -   Input 4: type='radio', name='nav-categories-list', id='nav-link-categories-video', placeholder='', visible=False
+2025-07-03 19:16:17,210 - INFO -   Input 5: type='radio', name='nav-categories-list', id='nav-link-categories-awards', placeholder='', visible=False
+2025-07-03 19:16:17,226 - INFO -   Input 6: type='radio', name='nav-categories-list', id='nav-link-categories-celebs', placeholder='', visible=False
+2025-07-03 19:16:17,243 - INFO -   Input 7: type='radio', name='nav-categories-list', id='nav-link-categories-comm', placeholder='', visible=False
+2025-07-03 19:16:17,264 - INFO -   Input 8: type='checkbox', name='imdbHeader-navLanguageSelectorDrawer', id='imdbHeader-navLanguageSelectorDrawer', placeholder='', visible=False
+2025-07-03 19:16:17,281 - INFO -   Input 9: type='checkbox', name='navSearch-searchState', id='navSearch-searchState', placeholder='', visible=False
+2025-07-03 19:16:17,297 - INFO -   Input 10: type='text', name='q', id='suggestion-search', placeholder='Search IMDb', visible=True
+2025-07-03 19:16:17,297 - INFO - ============================================================
+2025-07-03 19:16:19,298 - INFO - Looking for sign in button...
+2025-07-03 19:16:22,298 - INFO - Trying selector: //a[contains(@href, 'signin')]
+2025-07-03 19:16:25,464 - INFO - Successfully clicked sign in button using selector: //a[contains(@href, 'signin')]
+2025-07-03 19:16:30,479 - INFO - ============================================================
+2025-07-03 19:16:30,480 - INFO - PAGE DEBUG INFORMATION
+2025-07-03 19:16:30,480 - INFO - ============================================================
+2025-07-03 19:16:30,480 - INFO - Current URL: https://www.imdb.com/registration/signin/?ref=nv_generic_lgin&u=%2F
+2025-07-03 19:16:30,480 - INFO - Page Title: Sign in with IMDb - IMDb
+2025-07-03 19:16:30,487 - INFO - Found 83 links on the page
+2025-07-03 19:16:30,624 - INFO - Sign-in related links found:
+2025-07-03 19:16:30,628 - INFO - Found 2 forms on the page
+2025-07-03 19:16:30,633 - INFO - Found 15 input fields on the page
+2025-07-03 19:16:30,647 - INFO -   Input 1: type='checkbox', name='imdbHeader-navDrawer', id='imdbHeader-navDrawer', placeholder='', visible=False
+2025-07-03 19:16:30,661 - INFO -   Input 2: type='radio', name='nav-categories-list', id='nav-link-categories-mov', placeholder='', visible=False
+2025-07-03 19:16:30,675 - INFO -   Input 3: type='radio', name='nav-categories-list', id='nav-link-categories-tvshows', placeholder='', visible=False
+2025-07-03 19:16:30,689 - INFO -   Input 4: type='radio', name='nav-categories-list', id='nav-link-categories-video', placeholder='', visible=False
+2025-07-03 19:16:30,704 - INFO -   Input 5: type='radio', name='nav-categories-list', id='nav-link-categories-awards', placeholder='', visible=False
+2025-07-03 19:16:30,718 - INFO -   Input 6: type='radio', name='nav-categories-list', id='nav-link-categories-celebs', placeholder='', visible=False
+2025-07-03 19:16:30,733 - INFO -   Input 7: type='radio', name='nav-categories-list', id='nav-link-categories-comm', placeholder='', visible=False
+2025-07-03 19:16:30,747 - INFO -   Input 8: type='checkbox', name='imdbHeader-navLanguageSelectorDrawer', id='imdbHeader-navLanguageSelectorDrawer', placeholder='', visible=False
+2025-07-03 19:16:30,762 - INFO -   Input 9: type='checkbox', name='navSearch-searchState', id='navSearch-searchState', placeholder='', visible=False
+2025-07-03 19:16:30,777 - INFO -   Input 10: type='text', name='q', id='suggestion-search', placeholder='Search IMDb', visible=True
+2025-07-03 19:16:30,777 - INFO - ============================================================
+2025-07-03 19:16:32,778 - INFO - Starting account creation process...
+2025-07-03 19:16:35,782 - INFO - Current URL: https://www.imdb.com/registration/signin/?ref=nv_generic_lgin&u=%2F
+2025-07-03 19:16:35,782 - INFO - Trying create account selector: //a[contains(text(), 'Create account')]
+2025-07-03 19:16:56,353 - INFO - Trying create account selector: //a[contains(text(), 'Create a new account')]
+2025-07-03 19:17:16,882 - INFO - Trying create account selector: //a[contains(text(), 'Create Account')]
+2025-07-03 19:17:37,452 - INFO - Trying create account selector: //a[contains(text(), 'CREATE ACCOUNT')]
+2025-07-03 19:17:57,999 - INFO - Trying create account selector: //span[contains(text(), 'Create account')]
+2025-07-03 19:18:18,608 - INFO - Trying create account selector: //button[contains(text(), 'Create account')]
+2025-07-03 19:18:39,163 - INFO - Trying create account selector: #ap_register_link
+2025-07-03 19:18:59,706 - INFO - Trying create account selector: .auth-switch-link
+2025-07-03 19:19:30,877 - INFO - Trying create account selector: a[href*='register']
+2025-07-03 19:19:31,963 - INFO - Clicked create account link using selector: a[href*='register']
+2025-07-03 19:19:37,964 - INFO - Filling registration form...
+2025-07-03 19:19:37,972 - INFO - Current URL: https://www.imdb.com/ap/register?openid.return_to=https%3A%2F%2Fwww.imdb.com%2Fregistration%2Fap-signin-handler%2Fimdb_us&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=imdb_us&openid.mode=checkid_setup&siteState=eyJvcGVuaWQuYXNzb2NfaGFuZGxlIjoiaW1kYl91cyIsInJlZGlyZWN0VG8iOiJodHRwczovL3d3dy5pbWRiLmNvbS8_cmVmXz1sb2dpbiJ9&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&tag=imdbtag_reg-20
+2025-07-03 19:19:37,973 - INFO - Page title: IMDb Registration
+2025-07-03 19:19:38,075 - INFO - Screenshot saved as registration_page.png
+2025-07-03 19:19:38,084 - INFO - Found 14 input fields on the page
+2025-07-03 19:19:38,105 - INFO - Input 1: type='hidden', name='appActionToken', id='', placeholder=''
+2025-07-03 19:19:38,123 - INFO - Input 2: type='hidden', name='appAction', id='', placeholder=''
+2025-07-03 19:19:38,134 - INFO - Input 3: type='hidden', name='openid.return_to', id='', placeholder=''
+2025-07-03 19:19:38,144 - INFO - Input 4: type='hidden', name='prevRID', id='', placeholder=''
+2025-07-03 19:19:38,155 - INFO - Input 5: type='hidden', name='siteState', id='', placeholder=''
+2025-07-03 19:19:38,166 - INFO - Input 6: type='hidden', name='workflowState', id='', placeholder=''
+2025-07-03 19:19:38,177 - INFO - Input 7: type='hidden', name='claimToken', id='', placeholder=''
+2025-07-03 19:19:38,187 - INFO - Input 8: type='text', name='customerName', id='ap_customer_name', placeholder='First and last name'
+2025-07-03 19:19:38,197 - INFO - Input 9: type='email', name='email', id='ap_email', placeholder=''
+2025-07-03 19:19:38,208 - INFO - Input 10: type='password', name='password', id='ap_password', placeholder='at least 8 characters'
+2025-07-03 19:19:38,219 - INFO - Input 11: type='password', name='passwordCheck', id='ap_password_check', placeholder=''
+2025-07-03 19:19:38,230 - INFO - Input 12: type='submit', name='', id='continue', placeholder=''
+2025-07-03 19:19:38,241 - INFO - Input 13: type='hidden', name='metadata1', id='', placeholder=''
+2025-07-03 19:19:38,252 - INFO - Input 14: type='hidden', name='ue_back', id='', placeholder=''
+2025-07-03 19:19:44,605 - INFO - Successfully filled 4 form fields
+2025-07-03 19:19:46,618 - INFO - Looking for submit button...
+2025-07-03 19:19:47,693 - INFO - Clicked submit button using selector: #continue
+2025-07-03 19:19:53,785 - INFO - IMDB automation completed!
+2025-07-03 19:19:55,795 - INFO - Keeping browser open for 10 seconds for inspection...
+2025-07-03 19:20:05,916 - INFO - Final screenshot saved as final_state.png
+2025-07-03 19:20:08,091 - INFO - Browser closed
+2025-07-03 19:20:32,017 - INFO - Starting IMDB automation test...
+2025-07-03 19:20:32,018 - INFO - ====== WebDriver manager ======
+2025-07-03 19:20:32,762 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-03 19:20:32,800 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-03 19:20:32,830 - INFO - Driver [C:\Users\RESHMEN.K\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-03 19:20:33,856 - INFO - Chrome driver setup successfully
+2025-07-03 19:20:33,856 - INFO - Generated user data: {'first_name': 'TestDkqphqxk', 'email': 'testdkqphqxk@example.com', 'password': 'Test@dkqphqxk123'}
+2025-07-03 19:20:33,856 - INFO - Navigating to IMDB homepage...
+2025-07-03 19:20:38,825 - INFO - Successfully loaded IMDB homepage
+2025-07-03 19:20:40,950 - INFO - ============================================================
+2025-07-03 19:20:40,950 - INFO - PAGE DEBUG INFORMATION
+2025-07-03 19:20:40,950 - INFO - ============================================================
+2025-07-03 19:20:40,950 - INFO - Current URL: https://www.imdb.com/
+2025-07-03 19:20:40,951 - INFO - Page Title: IMDb: Ratings, Reviews, and Where to Watch the Best Movies & TV Shows
+2025-07-03 19:20:40,963 - INFO - Found 135 links on the page
+2025-07-03 19:20:41,143 - INFO - Sign-in related links found:
+2025-07-03 19:20:41,150 - INFO - Found 2 forms on the page
+2025-07-03 19:20:41,159 - INFO - Found 13 input fields on the page
+2025-07-03 19:20:41,178 - INFO -   Input 1: type='checkbox', name='imdbHeader-navDrawer', id='imdbHeader-navDrawer', placeholder='', visible=False
+2025-07-03 19:20:41,200 - INFO -   Input 2: type='radio', name='nav-categories-list', id='nav-link-categories-mov', placeholder='', visible=False
+2025-07-03 19:20:41,229 - INFO -   Input 3: type='radio', name='nav-categories-list', id='nav-link-categories-tvshows', placeholder='', visible=False
+2025-07-03 19:20:41,250 - INFO -   Input 4: type='radio', name='nav-categories-list', id='nav-link-categories-video', placeholder='', visible=False
+2025-07-03 19:20:41,266 - INFO -   Input 5: type='radio', name='nav-categories-list', id='nav-link-categories-awards', placeholder='', visible=False
+2025-07-03 19:20:41,281 - INFO -   Input 6: type='radio', name='nav-categories-list', id='nav-link-categories-celebs', placeholder='', visible=False
+2025-07-03 19:20:41,297 - INFO -   Input 7: type='radio', name='nav-categories-list', id='nav-link-categories-comm', placeholder='', visible=False
+2025-07-03 19:20:41,314 - INFO -   Input 8: type='checkbox', name='imdbHeader-navLanguageSelectorDrawer', id='imdbHeader-navLanguageSelectorDrawer', placeholder='', visible=False
+2025-07-03 19:20:41,332 - INFO -   Input 9: type='checkbox', name='navSearch-searchState', id='navSearch-searchState', placeholder='', visible=False
+2025-07-03 19:20:41,349 - INFO -   Input 10: type='text', name='q', id='suggestion-search', placeholder='Search IMDb', visible=True
+2025-07-03 19:20:41,349 - INFO - ============================================================
+2025-07-03 19:20:43,350 - INFO - Looking for sign in button...
+2025-07-03 19:20:46,351 - INFO - Trying selector: //a[contains(@href, 'signin')]
+2025-07-03 19:20:49,405 - INFO - Successfully clicked sign in button using selector: //a[contains(@href, 'signin')]
+2025-07-03 19:20:54,421 - INFO - ============================================================
+2025-07-03 19:20:54,421 - INFO - PAGE DEBUG INFORMATION
+2025-07-03 19:20:54,421 - INFO - ============================================================
+2025-07-03 19:20:54,421 - INFO - Current URL: https://www.imdb.com/registration/signin/?ref=nv_generic_lgin&u=%2F
+2025-07-03 19:20:54,421 - INFO - Page Title: Sign in with IMDb - IMDb
+2025-07-03 19:20:54,429 - INFO - Found 83 links on the page
+2025-07-03 19:20:54,569 - INFO - Sign-in related links found:
+2025-07-03 19:20:54,574 - INFO - Found 2 forms on the page
+2025-07-03 19:20:54,578 - INFO - Found 15 input fields on the page
+2025-07-03 19:20:54,594 - INFO -   Input 1: type='checkbox', name='imdbHeader-navDrawer', id='imdbHeader-navDrawer', placeholder='', visible=False
+2025-07-03 19:20:54,610 - INFO -   Input 2: type='radio', name='nav-categories-list', id='nav-link-categories-mov', placeholder='', visible=False
+2025-07-03 19:20:54,624 - INFO -   Input 3: type='radio', name='nav-categories-list', id='nav-link-categories-tvshows', placeholder='', visible=False
+2025-07-03 19:20:54,638 - INFO -   Input 4: type='radio', name='nav-categories-list', id='nav-link-categories-video', placeholder='', visible=False
+2025-07-03 19:20:54,653 - INFO -   Input 5: type='radio', name='nav-categories-list', id='nav-link-categories-awards', placeholder='', visible=False
+2025-07-03 19:20:54,667 - INFO -   Input 6: type='radio', name='nav-categories-list', id='nav-link-categories-celebs', placeholder='', visible=False
+2025-07-03 19:20:54,680 - INFO -   Input 7: type='radio', name='nav-categories-list', id='nav-link-categories-comm', placeholder='', visible=False
+2025-07-03 19:20:54,694 - INFO -   Input 8: type='checkbox', name='imdbHeader-navLanguageSelectorDrawer', id='imdbHeader-navLanguageSelectorDrawer', placeholder='', visible=False
+2025-07-03 19:20:54,708 - INFO -   Input 9: type='checkbox', name='navSearch-searchState', id='navSearch-searchState', placeholder='', visible=False
+2025-07-03 19:20:54,721 - INFO -   Input 10: type='text', name='q', id='suggestion-search', placeholder='Search IMDb', visible=True
+2025-07-03 19:20:54,721 - INFO - ============================================================
+2025-07-03 19:20:56,722 - INFO - Starting account creation process...
+2025-07-03 19:20:59,726 - INFO - Current URL: https://www.imdb.com/registration/signin/?ref=nv_generic_lgin&u=%2F
+2025-07-03 19:20:59,726 - INFO - Trying create account selector: //a[contains(text(), 'Create account')]
+2025-07-03 19:21:20,324 - INFO - Trying create account selector: //a[contains(text(), 'Create a new account')]
+2025-07-03 19:21:40,908 - INFO - Trying create account selector: //a[contains(text(), 'Create Account')]
+2025-07-03 19:22:01,446 - INFO - Trying create account selector: //a[contains(text(), 'CREATE ACCOUNT')]
+2025-07-03 19:22:21,997 - INFO - Trying create account selector: //span[contains(text(), 'Create account')]
+2025-07-03 19:22:42,555 - INFO - Trying create account selector: //button[contains(text(), 'Create account')]
+2025-07-03 19:23:03,124 - INFO - Trying create account selector: #ap_register_link
+2025-07-03 19:23:23,662 - INFO - Trying create account selector: .auth-switch-link
+2025-07-03 19:23:44,262 - INFO - Trying create account selector: a[href*='register']
+2025-07-03 19:23:45,351 - INFO - Clicked create account link using selector: a[href*='register']
+2025-07-03 19:23:51,353 - INFO - Filling registration form...
+2025-07-03 19:23:51,359 - INFO - Current URL: https://www.imdb.com/ap/register?openid.return_to=https%3A%2F%2Fwww.imdb.com%2Fregistration%2Fap-signin-handler%2Fimdb_us&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=imdb_us&openid.mode=checkid_setup&siteState=eyJvcGVuaWQuYXNzb2NfaGFuZGxlIjoiaW1kYl91cyIsInJlZGlyZWN0VG8iOiJodHRwczovL3d3dy5pbWRiLmNvbS8_cmVmXz1sb2dpbiJ9&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&tag=imdbtag_reg-20
+2025-07-03 19:23:51,359 - INFO - Page title: IMDb Registration
+2025-07-03 19:23:51,456 - INFO - Screenshot saved as registration_page.png
+2025-07-03 19:23:51,465 - INFO - Found 14 input fields on the page
+2025-07-03 19:23:51,486 - INFO - Input 1: type='hidden', name='appActionToken', id='', placeholder=''
+2025-07-03 19:23:51,506 - INFO - Input 2: type='hidden', name='appAction', id='', placeholder=''
+2025-07-03 19:23:51,517 - INFO - Input 3: type='hidden', name='openid.return_to', id='', placeholder=''
+2025-07-03 19:23:51,528 - INFO - Input 4: type='hidden', name='prevRID', id='', placeholder=''
+2025-07-03 19:23:51,540 - INFO - Input 5: type='hidden', name='siteState', id='', placeholder=''
+2025-07-03 19:23:51,551 - INFO - Input 6: type='hidden', name='workflowState', id='', placeholder=''
+2025-07-03 19:23:51,562 - INFO - Input 7: type='hidden', name='claimToken', id='', placeholder=''
+2025-07-03 19:23:51,574 - INFO - Input 8: type='text', name='customerName', id='ap_customer_name', placeholder='First and last name'
+2025-07-03 19:23:51,584 - INFO - Input 9: type='email', name='email', id='ap_email', placeholder=''
+2025-07-03 19:23:51,594 - INFO - Input 10: type='password', name='password', id='ap_password', placeholder='at least 8 characters'
+2025-07-03 19:23:51,605 - INFO - Input 11: type='password', name='passwordCheck', id='ap_password_check', placeholder=''
+2025-07-03 19:23:51,616 - INFO - Input 12: type='submit', name='', id='continue', placeholder=''
+2025-07-03 19:23:51,628 - INFO - Input 13: type='hidden', name='metadata1', id='', placeholder=''
+2025-07-03 19:23:51,639 - INFO - Input 14: type='hidden', name='ue_back', id='', placeholder=''
+2025-07-03 19:23:57,967 - INFO - Successfully filled 4 form fields
+2025-07-03 19:23:59,978 - INFO - Looking for submit button...
+2025-07-03 19:24:01,056 - INFO - Clicked submit button using selector: #continue
+2025-07-03 19:24:07,200 - INFO - IMDB automation completed!
+2025-07-03 19:24:09,210 - INFO - Keeping browser open for 10 seconds for inspection...
+2025-07-03 19:24:19,301 - INFO - Final screenshot saved as final_state.png
+2025-07-03 19:24:21,484 - INFO - Browser closed
+2025-07-03 19:25:47,202 - INFO - Starting IMDB automation test...
+2025-07-03 19:25:47,202 - INFO - ====== WebDriver manager ======
+2025-07-03 19:25:47,964 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-03 19:25:47,999 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-03 19:25:48,026 - INFO - Driver [C:\Users\RESHMEN.K\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-03 19:25:49,081 - INFO - Chrome driver setup successfully
+2025-07-03 19:25:49,082 - INFO - Generated user data: {'first_name': 'TestKmtfpfxr', 'email': 'testkmtfpfxr@example.com', 'password': 'Test@kmtfpfxr123'}
+2025-07-03 19:25:49,082 - INFO - Navigating to IMDB homepage...
+2025-07-03 19:25:54,812 - INFO - Successfully loaded IMDB homepage
+2025-07-03 19:25:56,837 - INFO - ============================================================
+2025-07-03 19:25:56,837 - INFO - PAGE DEBUG INFORMATION
+2025-07-03 19:25:56,837 - INFO - ============================================================
+2025-07-03 19:25:56,837 - INFO - Current URL: https://www.imdb.com/
+2025-07-03 19:25:56,837 - INFO - Page Title: IMDb: Ratings, Reviews, and Where to Watch the Best Movies & TV Shows
+2025-07-03 19:25:56,850 - INFO - Found 135 links on the page
+2025-07-03 19:25:57,016 - INFO - Sign-in related links found:
+2025-07-03 19:25:57,024 - INFO - Found 2 forms on the page
+2025-07-03 19:25:57,032 - INFO - Found 13 input fields on the page
+2025-07-03 19:25:57,050 - INFO -   Input 1: type='checkbox', name='imdbHeader-navDrawer', id='imdbHeader-navDrawer', placeholder='', visible=False
+2025-07-03 19:25:57,066 - INFO -   Input 2: type='radio', name='nav-categories-list', id='nav-link-categories-mov', placeholder='', visible=False
+2025-07-03 19:25:57,082 - INFO -   Input 3: type='radio', name='nav-categories-list', id='nav-link-categories-tvshows', placeholder='', visible=False
+2025-07-03 19:25:57,098 - INFO -   Input 4: type='radio', name='nav-categories-list', id='nav-link-categories-video', placeholder='', visible=False
+2025-07-03 19:25:57,114 - INFO -   Input 5: type='radio', name='nav-categories-list', id='nav-link-categories-awards', placeholder='', visible=False
+2025-07-03 19:25:57,131 - INFO -   Input 6: type='radio', name='nav-categories-list', id='nav-link-categories-celebs', placeholder='', visible=False
+2025-07-03 19:25:57,147 - INFO -   Input 7: type='radio', name='nav-categories-list', id='nav-link-categories-comm', placeholder='', visible=False
+2025-07-03 19:25:57,162 - INFO -   Input 8: type='checkbox', name='imdbHeader-navLanguageSelectorDrawer', id='imdbHeader-navLanguageSelectorDrawer', placeholder='', visible=False
+2025-07-03 19:25:57,179 - INFO -   Input 9: type='checkbox', name='navSearch-searchState', id='navSearch-searchState', placeholder='', visible=False
+2025-07-03 19:25:57,206 - INFO -   Input 10: type='text', name='q', id='suggestion-search', placeholder='Search IMDb', visible=True
+2025-07-03 19:25:57,206 - INFO - ============================================================
+2025-07-03 19:25:59,206 - INFO - Looking for sign in button...
+2025-07-03 19:26:02,207 - INFO - Trying selector: //a[contains(@href, 'signin')]
+2025-07-03 19:26:05,319 - INFO - Successfully clicked sign in button using selector: //a[contains(@href, 'signin')]
+2025-07-03 19:26:10,336 - INFO - ============================================================
+2025-07-03 19:26:10,336 - INFO - PAGE DEBUG INFORMATION
+2025-07-03 19:26:10,336 - INFO - ============================================================
+2025-07-03 19:26:10,336 - INFO - Current URL: https://www.imdb.com/registration/signin/?ref=nv_generic_lgin&u=%2F
+2025-07-03 19:26:10,336 - INFO - Page Title: Sign in with IMDb - IMDb
+2025-07-03 19:26:10,344 - INFO - Found 83 links on the page
+2025-07-03 19:26:10,477 - INFO - Sign-in related links found:
+2025-07-03 19:26:10,481 - INFO - Found 2 forms on the page
+2025-07-03 19:26:10,486 - INFO - Found 15 input fields on the page
+2025-07-03 19:26:10,500 - INFO -   Input 1: type='checkbox', name='imdbHeader-navDrawer', id='imdbHeader-navDrawer', placeholder='', visible=False
+2025-07-03 19:26:10,515 - INFO -   Input 2: type='radio', name='nav-categories-list', id='nav-link-categories-mov', placeholder='', visible=False
+2025-07-03 19:26:10,529 - INFO -   Input 3: type='radio', name='nav-categories-list', id='nav-link-categories-tvshows', placeholder='', visible=False
+2025-07-03 19:26:10,543 - INFO -   Input 4: type='radio', name='nav-categories-list', id='nav-link-categories-video', placeholder='', visible=False
+2025-07-03 19:26:10,556 - INFO -   Input 5: type='radio', name='nav-categories-list', id='nav-link-categories-awards', placeholder='', visible=False
+2025-07-03 19:26:10,570 - INFO -   Input 6: type='radio', name='nav-categories-list', id='nav-link-categories-celebs', placeholder='', visible=False
+2025-07-03 19:26:10,584 - INFO -   Input 7: type='radio', name='nav-categories-list', id='nav-link-categories-comm', placeholder='', visible=False
+2025-07-03 19:26:10,598 - INFO -   Input 8: type='checkbox', name='imdbHeader-navLanguageSelectorDrawer', id='imdbHeader-navLanguageSelectorDrawer', placeholder='', visible=False
+2025-07-03 19:26:10,612 - INFO -   Input 9: type='checkbox', name='navSearch-searchState', id='navSearch-searchState', placeholder='', visible=False
+2025-07-03 19:26:10,627 - INFO -   Input 10: type='text', name='q', id='suggestion-search', placeholder='Search IMDb', visible=True
+2025-07-03 19:26:10,627 - INFO - ============================================================
+2025-07-03 19:26:12,627 - INFO - Starting account creation process...
+2025-07-03 19:26:12,627 - INFO - Waiting for sign-in page to load...
+2025-07-03 19:26:14,644 - INFO - Current URL: https://www.imdb.com/registration/signin/?ref=nv_generic_lgin&u=%2F
+2025-07-03 19:26:14,739 - INFO - Screenshot saved as signin_page.png
+2025-07-03 19:26:14,739 - INFO - Trying create account selector: //*[@id='signin-options']/div/div[2]/a
+2025-07-03 19:26:23,196 - INFO - Filling registration form...
+2025-07-03 19:26:23,202 - INFO - Current URL: https://www.imdb.com/ap/register?openid.return_to=https%3A%2F%2Fwww.imdb.com%2Fregistration%2Fap-signin-handler%2Fimdb_us&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=imdb_us&openid.mode=checkid_setup&siteState=eyJvcGVuaWQuYXNzb2NfaGFuZGxlIjoiaW1kYl91cyIsInJlZGlyZWN0VG8iOiJodHRwczovL3d3dy5pbWRiLmNvbS8_cmVmXz1sb2dpbiJ9&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&tag=imdbtag_reg-20
+2025-07-03 19:26:23,203 - INFO - Page title: IMDb Registration
+2025-07-03 19:26:23,296 - INFO - Screenshot saved as registration_page.png
+2025-07-03 19:26:23,302 - INFO - Found 14 input fields on the page
+2025-07-03 19:26:23,314 - INFO - Input 1: type='hidden', name='appActionToken', id='', placeholder=''
+2025-07-03 19:26:23,326 - INFO - Input 2: type='hidden', name='appAction', id='', placeholder=''
+2025-07-03 19:26:23,339 - INFO - Input 3: type='hidden', name='openid.return_to', id='', placeholder=''
+2025-07-03 19:26:23,349 - INFO - Input 4: type='hidden', name='prevRID', id='', placeholder=''
+2025-07-03 19:26:23,361 - INFO - Input 5: type='hidden', name='siteState', id='', placeholder=''
+2025-07-03 19:26:23,372 - INFO - Input 6: type='hidden', name='workflowState', id='', placeholder=''
+2025-07-03 19:26:23,384 - INFO - Input 7: type='hidden', name='claimToken', id='', placeholder=''
+2025-07-03 19:26:23,395 - INFO - Input 8: type='text', name='customerName', id='ap_customer_name', placeholder='First and last name'
+2025-07-03 19:26:23,407 - INFO - Input 9: type='email', name='email', id='ap_email', placeholder=''
+2025-07-03 19:26:23,420 - INFO - Input 10: type='password', name='password', id='ap_password', placeholder='at least 8 characters'
+2025-07-03 19:26:23,433 - INFO - Input 11: type='password', name='passwordCheck', id='ap_password_check', placeholder=''
+2025-07-03 19:26:23,444 - INFO - Input 12: type='submit', name='', id='continue', placeholder=''
+2025-07-03 19:26:23,455 - INFO - Input 13: type='hidden', name='metadata1', id='', placeholder=''
+2025-07-03 19:26:23,468 - INFO - Input 14: type='hidden', name='ue_back', id='', placeholder=''
+2025-07-03 19:26:29,791 - INFO - Successfully filled 4 form fields
+2025-07-03 19:26:31,804 - INFO - Looking for submit button...
+2025-07-03 19:26:32,881 - INFO - Clicked submit button using selector: #continue
+2025-07-03 19:26:38,991 - INFO - IMDB automation completed!
+2025-07-03 19:26:41,001 - INFO - Keeping browser open for 10 seconds for inspection...
+2025-07-03 19:26:51,103 - INFO - Final screenshot saved as final_state.png
+2025-07-03 19:26:53,271 - INFO - Browser closed
+2025-07-28 10:01:46,527 - INFO - Starting IMDB automation test...
+2025-07-28 10:01:46,528 - INFO - ====== WebDriver manager ======
+2025-07-28 10:01:51,309 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-28 10:01:54,574 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-28 10:01:56,227 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-28 10:01:56,971 - INFO - WebDriver version 138.0.7204.168 selected
+2025-07-28 10:01:56,979 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.168/win32/chromedriver-win32.zip
+2025-07-28 10:01:56,979 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.168/win32/chromedriver-win32.zip
+2025-07-28 10:01:57,544 - INFO - Driver downloading response is 200
+2025-07-28 10:01:59,123 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-28 10:02:01,241 - INFO - Driver has been saved in cache [C:\Users\RESHMEN.K\.wdm\drivers\chromedriver\win64\138.0.7204.168]
+2025-07-28 10:02:03,281 - INFO - Chrome driver setup successfully
+2025-07-28 10:02:03,281 - INFO - Generated user data: {'first_name': 'TestGecqiooe', 'email': 'testgecqiooe@example.com', 'password': 'Test@gecqiooe123'}
+2025-07-28 10:02:03,281 - INFO - Navigating to IMDB homepage...
+2025-07-28 10:02:10,643 - INFO - Successfully loaded IMDB homepage
+2025-07-28 10:02:12,813 - INFO - ============================================================
+2025-07-28 10:02:12,813 - INFO - PAGE DEBUG INFORMATION
+2025-07-28 10:02:12,813 - INFO - ============================================================
+2025-07-28 10:02:12,814 - INFO - Current URL: https://www.imdb.com/
+2025-07-28 10:02:12,814 - INFO - Page Title: IMDb: Ratings, Reviews, and Where to Watch the Best Movies & TV Shows
+2025-07-28 10:02:12,848 - INFO - Found 148 links on the page
+2025-07-28 10:02:13,356 - INFO - Sign-in related links found:
+2025-07-28 10:02:13,378 - INFO - Found 2 forms on the page
+2025-07-28 10:02:13,403 - INFO - Found 13 input fields on the page
+2025-07-28 10:02:13,455 - INFO -   Input 1: type='checkbox', name='imdbHeader-navDrawer', id='imdbHeader-navDrawer', placeholder='', visible=False
+2025-07-28 10:02:13,489 - INFO -   Input 2: type='radio', name='nav-categories-list', id='nav-link-categories-mov', placeholder='', visible=False
+2025-07-28 10:02:13,524 - INFO -   Input 3: type='radio', name='nav-categories-list', id='nav-link-categories-tvshows', placeholder='', visible=False
+2025-07-28 10:02:13,559 - INFO -   Input 4: type='radio', name='nav-categories-list', id='nav-link-categories-video', placeholder='', visible=False
+2025-07-28 10:02:13,593 - INFO -   Input 5: type='radio', name='nav-categories-list', id='nav-link-categories-awards', placeholder='', visible=False
+2025-07-28 10:02:13,626 - INFO -   Input 6: type='radio', name='nav-categories-list', id='nav-link-categories-celebs', placeholder='', visible=False
+2025-07-28 10:02:13,659 - INFO -   Input 7: type='radio', name='nav-categories-list', id='nav-link-categories-comm', placeholder='', visible=False
+2025-07-28 10:02:13,697 - INFO -   Input 8: type='checkbox', name='imdbHeader-navLanguageSelectorDrawer', id='imdbHeader-navLanguageSelectorDrawer', placeholder='', visible=False
+2025-07-28 10:02:13,727 - INFO -   Input 9: type='checkbox', name='navSearch-searchState', id='navSearch-searchState', placeholder='', visible=False
+2025-07-28 10:02:13,761 - INFO -   Input 10: type='text', name='q', id='suggestion-search', placeholder='Search IMDb', visible=True
+2025-07-28 10:02:13,761 - INFO - ============================================================
+2025-07-28 10:02:15,763 - INFO - Looking for sign in button...
+2025-07-28 10:02:18,764 - INFO - Trying selector: //a[contains(@href, 'signin')]
+2025-07-28 10:02:23,256 - INFO - Successfully clicked sign in button using selector: //a[contains(@href, 'signin')]
+2025-07-28 10:02:28,358 - INFO - ============================================================
+2025-07-28 10:02:28,358 - INFO - PAGE DEBUG INFORMATION
+2025-07-28 10:02:28,358 - INFO - ============================================================
+2025-07-28 10:02:28,359 - INFO - Current URL: https://www.imdb.com/registration/signin/?u=%2F&ref_=hm_nv_generic_lgin
+2025-07-28 10:02:28,359 - INFO - Page Title: Sign in
+2025-07-28 10:02:28,375 - INFO - Found 82 links on the page
+2025-07-28 10:02:28,676 - INFO - Sign-in related links found:
+2025-07-28 10:02:28,685 - INFO - Found 2 forms on the page
+2025-07-28 10:02:28,699 - INFO - Found 13 input fields on the page
+2025-07-28 10:02:28,735 - INFO -   Input 1: type='checkbox', name='imdbHeader-navDrawer', id='imdbHeader-navDrawer', placeholder='', visible=False
+2025-07-28 10:02:28,772 - INFO -   Input 2: type='radio', name='nav-categories-list', id='nav-link-categories-mov', placeholder='', visible=False
+2025-07-28 10:02:28,808 - INFO -   Input 3: type='radio', name='nav-categories-list', id='nav-link-categories-tvshows', placeholder='', visible=False
+2025-07-28 10:02:28,841 - INFO -   Input 4: type='radio', name='nav-categories-list', id='nav-link-categories-video', placeholder='', visible=False
+2025-07-28 10:02:28,879 - INFO -   Input 5: type='radio', name='nav-categories-list', id='nav-link-categories-awards', placeholder='', visible=False
+2025-07-28 10:02:28,913 - INFO -   Input 6: type='radio', name='nav-categories-list', id='nav-link-categories-celebs', placeholder='', visible=False
+2025-07-28 10:02:28,946 - INFO -   Input 7: type='radio', name='nav-categories-list', id='nav-link-categories-comm', placeholder='', visible=False
+2025-07-28 10:02:28,978 - INFO -   Input 8: type='checkbox', name='imdbHeader-navLanguageSelectorDrawer', id='imdbHeader-navLanguageSelectorDrawer', placeholder='', visible=False
+2025-07-28 10:02:29,008 - INFO -   Input 9: type='checkbox', name='navSearch-searchState', id='navSearch-searchState', placeholder='', visible=False
+2025-07-28 10:02:29,043 - INFO -   Input 10: type='text', name='q', id='suggestion-search', placeholder='Search IMDb', visible=True
+2025-07-28 10:02:29,043 - INFO - ============================================================
+2025-07-28 10:02:31,044 - INFO - Starting account creation process...
+2025-07-28 10:02:31,044 - INFO - Waiting for sign-in page to load...
+2025-07-28 10:04:15,954 - INFO - Current URL: https://www.imdb.com/registration/signin/?u=%2F&ref_=hm_nv_generic_lgin
+2025-07-28 10:04:16,118 - INFO - Screenshot saved as signin_page.png
+2025-07-28 10:04:16,118 - INFO - Trying create account selector: //*[@id='signin-options']/div/div[2]/a
+2025-07-28 10:04:36,712 - INFO - Trying create account selector: //a[contains(text(), 'Create account')]
+2025-07-28 10:04:51,744 - INFO - Trying create account selector: //a[contains(text(), 'Create a new account')]
+2025-07-28 10:05:12,347 - INFO - Trying create account selector: //a[contains(text(), 'Create Account')]
+2025-07-28 10:05:32,931 - INFO - Trying create account selector: //a[contains(text(), 'CREATE ACCOUNT')]
+2025-07-28 10:05:53,504 - INFO - Trying create account selector: //span[contains(text(), 'Create account')]
+2025-07-28 10:06:14,039 - INFO - Trying create account selector: //button[contains(text(), 'Create account')]
+2025-07-28 10:06:34,614 - INFO - Trying create account selector: #signin-options div div a
+2025-07-28 10:06:55,162 - INFO - Trying create account selector: #ap_register_link
+2025-07-28 10:07:15,751 - INFO - Trying create account selector: .auth-switch-link
+2025-07-28 10:07:36,337 - INFO - Trying create account selector: a[href*='register']
+2025-07-28 10:07:52,865 - INFO - Filling registration form...
+2025-07-28 10:07:52,879 - INFO - Current URL: https://www.imdb.com/ap/register?openid.return_to=https%3A%2F%2Fwww.imdb.com%2Fregistration%2Fap-signin-handler%2Fimdb_us&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=imdb_us&openid.mode=checkid_setup&siteState=eyJvcGVuaWQuYXNzb2NfaGFuZGxlIjoiaW1kYl91cyIsInJlZGlyZWN0VG8iOiJodHRwczovL3d3dy5pbWRiLmNvbS8ifQ&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+2025-07-28 10:07:52,880 - INFO - Page title: IMDb Registration
+2025-07-28 10:07:53,046 - INFO - Screenshot saved as registration_page.png
+2025-07-28 10:07:53,064 - INFO - Found 14 input fields on the page
+2025-07-28 10:07:53,094 - INFO - Input 1: type='hidden', name='appActionToken', id='', placeholder=''
+2025-07-28 10:07:53,117 - INFO - Input 2: type='hidden', name='appAction', id='', placeholder=''
+2025-07-28 10:07:53,141 - INFO - Input 3: type='hidden', name='openid.return_to', id='', placeholder=''
+2025-07-28 10:07:53,164 - INFO - Input 4: type='hidden', name='prevRID', id='', placeholder=''
+2025-07-28 10:07:53,195 - INFO - Input 5: type='hidden', name='siteState', id='', placeholder=''
+2025-07-28 10:07:53,222 - INFO - Input 6: type='hidden', name='workflowState', id='', placeholder=''
+2025-07-28 10:07:53,250 - INFO - Input 7: type='hidden', name='claimToken', id='', placeholder=''
+2025-07-28 10:07:53,275 - INFO - Input 8: type='text', name='customerName', id='ap_customer_name', placeholder='First and last name'
+2025-07-28 10:07:53,302 - INFO - Input 9: type='email', name='email', id='ap_email', placeholder=''
+2025-07-28 10:07:53,329 - INFO - Input 10: type='password', name='password', id='ap_password', placeholder='at least 8 characters'
+2025-07-28 10:07:53,356 - INFO - Input 11: type='password', name='passwordCheck', id='ap_password_check', placeholder=''
+2025-07-28 10:07:53,382 - INFO - Input 12: type='submit', name='', id='continue', placeholder=''
+2025-07-28 10:07:53,408 - INFO - Input 13: type='hidden', name='metadata1', id='', placeholder=''
+2025-07-28 10:07:53,435 - INFO - Input 14: type='hidden', name='ue_back', id='', placeholder=''
+2025-07-28 10:08:00,227 - INFO - Successfully filled 4 form fields
+2025-07-28 10:08:02,275 - INFO - Looking for submit button...
+2025-07-28 10:08:03,451 - INFO - Clicked submit button using selector: #continue
+2025-07-28 10:08:11,549 - INFO - IMDB automation completed!
+2025-07-28 10:08:13,632 - INFO - Keeping browser open for 10 seconds for inspection...
+2025-07-28 10:08:23,840 - INFO - Final screenshot saved as final_state.png
+2025-07-28 10:08:26,299 - INFO - Browser closed
+2025-07-30 08:33:32,675 - INFO - Starting IMDB automation script
+2025-07-30 08:33:33,177 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-07-30 08:33:34,445 - INFO - Chrome browser initialized
+2025-07-30 08:33:34,497 - INFO - Browser window maximized
+2025-07-30 08:33:42,429 - INFO - Navigated to IMDB website
+2025-07-30 08:33:43,004 - INFO - Entered 'The Fantastic Four' in search box
+2025-07-30 08:33:43,034 - INFO - Search input validation passed
+2025-07-30 08:33:43,426 - INFO - Screenshot saved: search_completed.png
+2025-07-30 08:33:43,444 - INFO - JavaScript alert created
+2025-07-30 08:33:46,445 - INFO - Waited 3 seconds for alert
+2025-07-30 08:33:46,451 - INFO - Switched to alert
+2025-07-30 08:33:46,494 - INFO - Alert accepted
+2025-07-30 08:33:47,184 - INFO - Screenshot saved: alert_handled.png
+2025-07-30 08:33:49,119 - INFO - Clicked Sign In button
+2025-07-30 08:33:49,342 - INFO - Screenshot saved: signin_clicked.png
+2025-07-30 08:33:54,368 - INFO - Navigated back to previous page
+2025-07-30 08:33:59,369 - INFO - Waited 5 seconds
+2025-07-30 08:33:59,728 - INFO - Screenshot saved: final_state.png
+2025-07-30 08:34:00,067 - INFO - Page source saved as: page_source.html
+2025-07-30 08:34:02,518 - INFO - Browser closed - Script completed successfully
+2025-07-30 08:46:15,748 - INFO - Starting IMDB automation script
+2025-07-30 08:46:16,004 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-07-30 08:46:17,462 - INFO - Chrome browser initialized with enhanced options
+2025-07-30 08:46:17,478 - INFO - Browser window maximized
+2025-07-30 08:46:27,423 - INFO - Navigated to IMDB website
+2025-07-30 08:46:27,433 - INFO - Page load time: 9916ms
+2025-07-30 08:46:31,381 - INFO - Entered 'The Fantastic Four' in search box with typing simulation
+2025-07-30 08:46:31,424 - INFO - Search input validation passed with multiple verification methods
+2025-07-30 08:46:31,783 - INFO - Screenshot saved: search_completed_20250730_084631.png
+2025-07-30 08:46:31,783 - INFO - Browser info: {'title': 'IMDb: Ratings, Reviews, and Where to Watch the Best Movies & TV Shows', 'url': 'https://www.imdb.com/', 'userAgent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36', 'viewport': {'height': 739, 'width': 1536}}
+2025-07-30 08:46:31,813 - INFO - Enhanced JavaScript alert created with custom styling
+2025-07-30 08:46:35,814 - INFO - Waited 4 seconds for enhanced alert
+2025-07-30 08:46:35,817 - INFO - Switched to alert
+2025-07-30 08:46:35,853 - INFO - Alert accepted
+2025-07-30 08:46:36,318 - INFO - Screenshot saved: alert_handled.png
+2025-07-30 08:46:38,706 - INFO - Sign In button location: {'x': 1265, 'y': 16}, size: {'height': 25, 'width': 50}
+2025-07-30 08:46:40,762 - INFO - Clicked Sign In button using ActionChains
+2025-07-30 08:46:40,821 - ERROR - Error clicking Sign In button: Message: stale element reference: stale element not found
+  (Session info: chrome=138.0.7204.169); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff76d56cda5+78885]
+	GetHandleVerifier [0x0x7ff76d56ce00+78976]
+	(No symbol) [0x0x7ff76d329bca]
+	(No symbol) [0x0x7ff76d33ffe4]
+	(No symbol) [0x0x7ff76d33eab3]
+	(No symbol) [0x0x7ff76d3322c1]
+	(No symbol) [0x0x7ff76d332421]
+	(No symbol) [0x0x7ff76d33018f]
+	(No symbol) [0x0x7ff76d334951]
+	(No symbol) [0x0x7ff76d3d25ab]
+	(No symbol) [0x0x7ff76d3a8b8a]
+	(No symbol) [0x0x7ff76d3d122f]
+	(No symbol) [0x0x7ff76d3a8963]
+	(No symbol) [0x0x7ff76d3716b1]
+	(No symbol) [0x0x7ff76d372443]
+	GetHandleVerifier [0x0x7ff76d844eed+3061101]
+	GetHandleVerifier [0x0x7ff76d83f33d+3037629]
+	GetHandleVerifier [0x0x7ff76d85e592+3165202]
+	GetHandleVerifier [0x0x7ff76d58730e+186766]
+	GetHandleVerifier [0x0x7ff76d58eb3f+217535]
+	GetHandleVerifier [0x0x7ff76d5759b4+114740]
+	GetHandleVerifier [0x0x7ff76d575b69+115177]
+	GetHandleVerifier [0x0x7ff76d55c368+10728]
+	BaseThreadInitThunk [0x0x7ff8a471e8d7+23]
+	RtlUserThreadStart [0x0x7ff8a613c34c+44]
+
+2025-07-31 09:05:54,805 - INFO - Starting IMDB automation script
+2025-07-31 09:05:55,002 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-07-31 09:05:56,551 - INFO - Chrome browser initialized
+2025-07-31 09:07:05,224 - INFO - Starting IMDB automation script
+2025-07-31 09:07:05,646 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-07-31 09:07:06,878 - INFO - Chrome browser initialized
+2025-07-31 09:09:13,416 - INFO - Starting IMDB automation script
+2025-07-31 09:20:25,366 - INFO - Starting IMDB automation script
+2025-07-31 09:20:25,546 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-07-31 09:20:26,869 - INFO - Chrome browser initialized
+2025-07-31 09:20:26,915 - INFO - Browser window maximized
+2025-07-31 09:20:28,194 - INFO - Navigated to IMDB website
+2025-07-31 09:20:38,175 - INFO - Entered 'The Fantastic Four' in search box
+2025-07-31 09:20:38,241 - INFO - Search input validation passed
+2025-07-31 09:20:38,698 - INFO - Screenshot saved: search_completed.png
+2025-07-31 09:20:38,711 - INFO - JavaScript alert created
+2025-07-31 09:20:41,712 - INFO - Waited 3 seconds for alert
+2025-07-31 09:20:41,714 - INFO - Switched to alert
+2025-07-31 09:20:41,725 - INFO - Alert accepted
+2025-07-31 09:20:42,150 - INFO - Screenshot saved: alert_handled.png
+2025-07-31 09:20:44,496 - INFO - Clicked Sign In button
+2025-07-31 09:20:44,688 - INFO - Screenshot saved: signin_clicked.png
+2025-07-31 09:20:55,312 - INFO - Navigated back to previous page
+2025-07-31 09:21:00,314 - INFO - Waited 5 seconds
+2025-07-31 09:21:00,600 - INFO - Screenshot saved: final_state.png
+2025-07-31 09:21:00,872 - INFO - Page source saved as: page_source.html
+2025-07-31 09:21:03,233 - INFO - Browser closed - Script completed successfully
+2025-08-01 08:21:51,059 - INFO - Starting IMDB automation script
+2025-08-01 08:23:30,840 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-08-01 08:23:30,840 - WARNING - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2025-08-01 08:23:32,331 - INFO - Chrome browser initialized
+2025-08-01 08:23:32,378 - INFO - Browser window maximized
+2025-08-01 08:24:12,291 - INFO - Navigated to IMDB website
+2025-08-01 08:24:12,294 - INFO - Switched to main content
+2025-08-01 08:24:12,327 - INFO - Element found in main content
+2025-08-01 08:24:12,541 - INFO - Entered 'The Fantastic Four' in search box
+2025-08-01 08:24:12,654 - INFO - Search input validation passed
+2025-08-01 08:24:12,657 - INFO - Switched to main content
+2025-08-01 08:24:12,985 - INFO - Screenshot saved: search_completed.png
+2025-08-01 08:24:13,033 - INFO - JavaScript alert created
+2025-08-01 08:24:16,034 - INFO - Waited 3 seconds for alert
+2025-08-01 08:24:16,036 - INFO - Switched to alert
+2025-08-01 08:24:16,044 - INFO - Alert accepted
+2025-08-01 08:24:16,362 - INFO - Screenshot saved: alert_handled.png
+2025-08-01 08:24:16,366 - INFO - Switched to main content
+2025-08-01 08:24:16,401 - INFO - Element found in main content
+2025-08-01 08:24:18,152 - INFO - Clicked Sign In button
+2025-08-01 08:24:18,210 - INFO - Switched to main content
+2025-08-01 08:24:18,370 - INFO - Screenshot saved: signin_clicked.png
+2025-08-01 08:24:18,373 - INFO - Switched to main content
+2025-08-01 08:24:26,603 - INFO - Navigated back to previous page
+2025-08-01 08:24:31,604 - INFO - Waited 5 seconds
+2025-08-01 08:24:31,607 - INFO - Switched to main content
+2025-08-01 08:24:32,015 - INFO - Screenshot saved: final_state.png
+2025-08-01 08:24:32,279 - INFO - Page source saved as: page_source.html
+2025-08-01 08:24:34,626 - INFO - Browser closed - Script completed successfully
+2025-08-01 08:29:10,061 - INFO - Starting IMDB automation script
+2025-08-01 08:29:10,737 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-08-01 08:29:12,091 - INFO - Chrome browser initialized
+2025-08-01 08:29:12,152 - INFO - Browser window maximized
+2025-08-01 08:29:16,399 - INFO - Navigated to IMDB website
+2025-08-01 08:29:16,402 - WARNING - Error switching to main content: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.169)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6f447cda5+78885]
+	GetHandleVerifier [0x0x7ff6f447ce00+78976]
+	(No symbol) [0x0x7ff6f4239bca]
+	(No symbol) [0x0x7ff6f4211e71]
+	(No symbol) [0x0x7ff6f42c039e]
+	(No symbol) [0x0x7ff6f42e0b42]
+	(No symbol) [0x0x7ff6f42b8963]
+	(No symbol) [0x0x7ff6f42816b1]
+	(No symbol) [0x0x7ff6f4282443]
+	GetHandleVerifier [0x0x7ff6f4754eed+3061101]
+	GetHandleVerifier [0x0x7ff6f474f33d+3037629]
+	GetHandleVerifier [0x0x7ff6f476e592+3165202]
+	GetHandleVerifier [0x0x7ff6f449730e+186766]
+	GetHandleVerifier [0x0x7ff6f449eb3f+217535]
+	GetHandleVerifier [0x0x7ff6f44859b4+114740]
+	GetHandleVerifier [0x0x7ff6f4485b69+115177]
+	GetHandleVerifier [0x0x7ff6f446c368+10728]
+	BaseThreadInitThunk [0x0x7ff847f3e8d7+23]
+	RtlUserThreadStart [0x0x7ff84a11c34c+44]
+
+2025-08-01 08:29:16,405 - ERROR - Unexpected error during search input: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.169)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6f447cda5+78885]
+	GetHandleVerifier [0x0x7ff6f447ce00+78976]
+	(No symbol) [0x0x7ff6f4239bca]
+	(No symbol) [0x0x7ff6f4211e71]
+	(No symbol) [0x0x7ff6f42c039e]
+	(No symbol) [0x0x7ff6f42e0b42]
+	(No symbol) [0x0x7ff6f42b8963]
+	(No symbol) [0x0x7ff6f42816b1]
+	(No symbol) [0x0x7ff6f4282443]
+	GetHandleVerifier [0x0x7ff6f4754eed+3061101]
+	GetHandleVerifier [0x0x7ff6f474f33d+3037629]
+	GetHandleVerifier [0x0x7ff6f476e592+3165202]
+	GetHandleVerifier [0x0x7ff6f449730e+186766]
+	GetHandleVerifier [0x0x7ff6f449eb3f+217535]
+	GetHandleVerifier [0x0x7ff6f44859b4+114740]
+	GetHandleVerifier [0x0x7ff6f4485b69+115177]
+	GetHandleVerifier [0x0x7ff6f446c368+10728]
+	BaseThreadInitThunk [0x0x7ff847f3e8d7+23]
+	RtlUserThreadStart [0x0x7ff84a11c34c+44]
+
+2025-08-01 08:34:24,729 - INFO - Starting IMDB automation script
+2025-08-01 08:34:24,730 - ERROR - Unexpected error during browser setup: name 'Options' is not defined
+2025-08-01 08:38:19,759 - INFO - Starting IMDB automation script
+2025-08-01 08:38:20,034 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-08-01 08:38:23,259 - INFO - Chrome browser initialized
+2025-08-01 08:38:23,313 - INFO - Browser window maximized
+2025-08-01 08:38:32,148 - INFO - Navigated to IMDB website
+2025-08-01 08:38:32,293 - INFO - Switched to main content
+2025-08-01 08:38:32,368 - INFO - Element found in main content
+2025-08-01 08:38:32,546 - INFO - Entered 'The Fantastic Four' in search box
+2025-08-01 08:38:32,704 - INFO - Search input validation passed
+2025-08-01 08:38:32,708 - INFO - Switched to main content
+2025-08-01 08:38:32,984 - INFO - Screenshot saved: search_completed.png
+2025-08-01 08:38:33,000 - INFO - JavaScript alert created
+2025-08-01 08:38:36,002 - INFO - Waited 3 seconds for alert
+2025-08-01 08:38:36,007 - INFO - Switched to alert
+2025-08-01 08:38:36,023 - INFO - Alert accepted
+2025-08-01 08:38:36,702 - INFO - Screenshot saved: alert_handled.png
+2025-08-01 08:38:36,709 - INFO - Switched to main content
+2025-08-01 08:38:47,070 - INFO - Element not found in main content, checking frames...
+2025-08-01 08:39:28,285 - ERROR - Timeout or frame error: Sign In button not found within 10 seconds
+2025-08-01 08:39:28,289 - INFO - Switched to main content
+2025-08-01 08:39:28,537 - INFO - Screenshot saved: error_signin_timeout.png
+2025-08-01 08:39:32,556 - INFO - Browser closed successfully
+2025-08-01 08:40:13,863 - INFO - Starting IMDB automation script
+2025-08-01 08:40:14,212 - WARNING - The chromedriver version (137.0.7151.119) detected in PATH at C:\webdrivers\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.169); currently, chromedriver 138.0.7204.183 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+2025-08-01 08:40:17,132 - INFO - Chrome browser initialized
+2025-08-01 08:40:17,177 - INFO - Browser window maximized
+2025-08-01 08:40:32,080 - INFO - Navigated to IMDB website
+2025-08-01 08:40:32,086 - INFO - Switched to main content
+2025-08-01 08:40:32,120 - INFO - Element found in main content
+2025-08-01 08:40:32,410 - INFO - Entered 'The Fantastic Four' in search box
+2025-08-01 08:40:32,517 - INFO - Search input validation passed
+2025-08-01 08:40:32,520 - INFO - Switched to main content
+2025-08-01 08:40:32,847 - INFO - Screenshot saved: search_completed.png
+2025-08-01 08:40:32,861 - INFO - JavaScript alert created
+2025-08-01 08:40:35,862 - INFO - Waited 3 seconds for alert
+2025-08-01 08:40:35,865 - INFO - Switched to alert
+2025-08-01 08:40:35,916 - INFO - Alert accepted
+2025-08-01 08:40:36,163 - INFO - Screenshot saved: alert_handled.png
+2025-08-01 08:40:36,170 - INFO - Switched to main content
+2025-08-01 08:40:41,340 - INFO - Element not found in main content, checking frames...
+2025-08-01 08:40:56,854 - INFO - Element found in main content
+2025-08-01 08:40:56,854 - INFO - Found Sign In button with selector: ('xpath', "//a[contains(@class, 'ipc-btn') and .//span[contains(text(), 'Sign in')]]")
+2025-08-01 08:41:03,388 - INFO - Clicked Sign In button
+2025-08-01 08:41:03,419 - INFO - Switched to main content
+2025-08-01 08:41:03,594 - INFO - Screenshot saved: signin_clicked.png
+2025-08-01 08:41:03,599 - INFO - Switched to main content
+2025-08-01 08:41:08,092 - INFO - Navigated back to previous page
+2025-08-01 08:41:11,098 - INFO - Waited 3 seconds
+2025-08-01 08:41:11,114 - INFO - Switched to main content
+2025-08-01 08:41:11,398 - INFO - Screenshot saved: final_state.png
+2025-08-01 08:41:11,695 - INFO - Page source saved as: page_source.html
+2025-08-01 08:41:15,490 - INFO - Browser closed successfully
+2025-08-01 08:41:15,491 - INFO - Script completed
